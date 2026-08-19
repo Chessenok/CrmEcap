@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Yrp4LXopkcUgu6Ocfi3qRePRwPCzi3UsBWGQRc6HNuw=",
+  "Source": "crm_api",
+  "BasePath": "_content/crm_api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
